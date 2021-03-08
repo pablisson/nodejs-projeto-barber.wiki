@@ -11,10 +11,14 @@ Inicializa um projeto utilizando o yarn
 
 ``yarn add express``
 
-O TypeScript é um pacote bastante importante. Ele permite, dentro do código javascript, obrigar a trabalhar com tipagem semelhante ao C# e Java. A pesar de não exatamente a mesma coisa, isso permite uma melhor organização do código, bem como trabalhar com Padrões de Projeto. 
+O TypeScript é um pacote bastante importante. Ele permite, dentro do código javascript, obrigar a trabalhar com tipagem semelhante ao C# e Java. A pesar de não exatamente a mesma coisa, isso permite uma melhor organização do código, bem como trabalhar com Padrões de Projeto. Além disso ele reconhece os pacotes instalados e permite ver as propriedades e metodos públicos.
 
 ``yarn add typescript -D``
 
 O comando abaixo gera o arquivo de configuração do typescript
+
 ``yarn tsc --init``
+
+Nem sempre o type script reconhecerá os pacotes existentes desse modo é preciso utilizar o comando yarn add @types/<nome-do-pacote>
+
 ``yarn add @types/express -D``
